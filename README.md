@@ -65,12 +65,6 @@ Tech Stack
 ### AI Model
 
 *   Qwen2.5:1.5B
-    
-
-Project Structure
------------------
-
-`   frontend/  ├── src/  │   ├── app/  │   ├── components/  │   └── ai/  backend/  ├── index.js  ├── context.txt  └── package.json   `
 
 Installation
 ------------
@@ -80,12 +74,16 @@ Installation
 Frontend Setup
 --------------
 
-`   cd courage-computer  npm install  npm run dev   `
+``   cd courage-computer ``  
+``   npm install  ``
+``   npm run dev   ``
 
 Backend Setup
 -------------
 
-`   cd ollama-backend  npm install  node index.js   `
+``   cd ollama-backend `` 
+``   npm install  ``
+``   node index.js   ``
 
 Ollama Setup
 ------------
@@ -96,14 +94,14 @@ Install Ollama:
 
 Run model:
 
-`   ollama run qwen2.5:1.5b   `
+``   ollama run qwen2.5:1.5b   ``
 
 Personality System
 ------------------
 
 The AI personality is controlled through:
 
-`   ollama-backend/context.txt   `
+``   ollama-backend/context.txt   ``
 
 This file defines:
 
